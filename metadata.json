@@ -1,0 +1,5 @@
+{
+  "name": "OrbitLogic - 轴承轨迹教学",
+  "description": "Interactive visualization of journal bearing orbital trajectories, demonstrating the superposition of forward and backward precession.",
+  "requestFramePermissions": []
+}
